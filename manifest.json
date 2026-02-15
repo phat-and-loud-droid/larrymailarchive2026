@@ -1,0 +1,15 @@
+{
+  "short_name": "MailArchive",
+  "name": "Email Archive",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ],
+  "start_url": "INDEX.html",
+  "display": "standalone",
+  "background_color": "#f0f0f2",
+  "theme_color": "#007AFF"
+}

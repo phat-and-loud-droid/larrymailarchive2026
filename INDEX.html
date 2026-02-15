@@ -1,0 +1,50 @@
+<html><head><meta charset='UTF-8' name='viewport' content='width=device-width, initial-scale=1.0'><meta name='apple-mobile-web-app-capable' content='yes'><meta name='apple-mobile-web-app-status-bar-style' content='black-translucent'><link rel='manifest' href='manifest.json'><link rel='apple-touch-icon' href='icon.png'><style>
+body{font-family:sans-serif;padding:20px;background:#f0f0f2;color:#333;}
+.stats{display:flex;gap:10px;margin-bottom:20px;}
+.box{background:#fff;padding:15px;border-radius:12px;flex:1;box-shadow:0 4px 10px rgba(0,0,0,0.05);border-top:5px solid #007AFF;}
+.val{display:block;font-size:1.5em;font-weight:bold;color:#007AFF;}
+table{width:100%;background:#fff;border-collapse:collapse;border-radius:12px;overflow:hidden;box-shadow:0 4px 10px rgba(0,0,0,0.05);}
+td,th{padding:15px;border-bottom:1px solid #eee;text-align:left;}
+th{background:#007AFF;color:#fff;}
+#searchInput{width:100%;padding:15px;margin-bottom:20px;border-radius:10px;border:1px solid #ccc;font-size:1em;box-sizing:border-box;}
+.guide-box{background:#fff9c4; border:2px solid #fbc02d; padding:20px; border-radius:12px; margin-bottom:25px; line-height:1.5;}
+.guide-box h2 {margin-top:0; color:#f57f17; font-size:1.2em;}
+.btn-close {background:#fbc02d; border:none; padding:5px 10px; border-radius:5px; cursor:pointer; font-weight:bold; float:right;}
+</style><script>
+function searchTable() {
+    var input = document.getElementById('searchInput');
+    var filter = input.value.toUpperCase();
+    var tr = document.getElementsByTagName('tr');
+    for (var i = 1; i < tr.length; i++) {
+        var td = tr[i].getElementsByTagName('td')[0];
+        if (td) {
+            tr[i].style.display = td.innerHTML.toUpperCase().indexOf(filter) > -1 ? '' : 'none';
+        }
+    }
+}
+function hideInstructions() {
+    document.getElementById('instructions').style.display = 'none';
+}
+</script></head><body>
+
+<div id='instructions' class='guide-box'>
+    <button class='btn-close' onclick='hideInstructions()'>✕ Close</button>
+    <h2>How to use this Archive</h2>
+    <p><strong>1. Save as App:</strong> Tap the <b>Share icon</b> (square with arrow) and select <b>'Add to Home Screen'</b>. The flag icon will appear on your home screen.</p>
+    <p><strong>2. Search:</strong> Use the bar below to filter by year.</p>
+    <p><strong>3. Open:</strong> Tap 📂 Open to view all messages from a specific year.</p>
+</div>
+
+<h1>Email Archive Dashboard</h1>
+<input type='text' id='searchInput' onkeyup='searchTable()' placeholder='Search year...'>
+
+<div class='stats'>
+    <div class='box'><span class='val'>205</span>Emails</div>
+    <div class='box'><span class='val'>116</span>Images</div>
+</div>
+
+<table>
+    <tr><th>Year</th><th>Count</th><th>Action</th></tr>
+    <tr><td><b>2009</b></td><td>2 Emails</td><td><a href='2009/Archive_2009.html'>📂 Open</a></td></tr><tr><td><b>2012</b></td><td>2 Emails</td><td><a href='2012/Archive_2012.html'>📂 Open</a></td></tr><tr><td><b>2013</b></td><td>1 Emails</td><td><a href='2013/Archive_2013.html'>📂 Open</a></td></tr><tr><td><b>2014</b></td><td>5 Emails</td><td><a href='2014/Archive_2014.html'>📂 Open</a></td></tr><tr><td><b>2015</b></td><td>45 Emails</td><td><a href='2015/Archive_2015.html'>📂 Open</a></td></tr><tr><td><b>2016</b></td><td>7 Emails</td><td><a href='2016/Archive_2016.html'>📂 Open</a></td></tr><tr><td><b>2017</b></td><td>8 Emails</td><td><a href='2017/Archive_2017.html'>📂 Open</a></td></tr><tr><td><b>2018</b></td><td>19 Emails</td><td><a href='2018/Archive_2018.html'>📂 Open</a></td></tr><tr><td><b>2019</b></td><td>20 Emails</td><td><a href='2019/Archive_2019.html'>📂 Open</a></td></tr><tr><td><b>2020</b></td><td>15 Emails</td><td><a href='2020/Archive_2020.html'>📂 Open</a></td></tr><tr><td><b>2021</b></td><td>9 Emails</td><td><a href='2021/Archive_2021.html'>📂 Open</a></td></tr><tr><td><b>2022</b></td><td>10 Emails</td><td><a href='2022/Archive_2022.html'>📂 Open</a></td></tr><tr><td><b>2023</b></td><td>27 Emails</td><td><a href='2023/Archive_2023.html'>📂 Open</a></td></tr><tr><td><b>2024</b></td><td>12 Emails</td><td><a href='2024/Archive_2024.html'>📂 Open</a></td></tr><tr><td><b>2025</b></td><td>22 Emails</td><td><a href='2025/Archive_2025.html'>📂 Open</a></td></tr><tr><td><b>2026</b></td><td>1 Emails</td><td><a href='2026/Archive_2026.html'>📂 Open</a></td></tr>
+</table>
+</body></html>
